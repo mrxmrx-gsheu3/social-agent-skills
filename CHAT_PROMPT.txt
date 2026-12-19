@@ -1,0 +1,15 @@
+=== نسخ ولصق لأي شات ذكاء اصطناعي (Claude / Gemini / ChatGPT) ===
+
+عندما أرسل لك رابط من أي منصة تواصل اجتماعي (تيك توك، يوتيوب، إنستغرام، فيسبوك، X/تويتر، ريديت، تيليجرام، سناب شات، تويتش، ثريدز، لينكدإن، بينترست، وغيرها):
+1. في بيئة طرفية محلية (Claude Code / Gemini CLI / Codex / Cursor / Termux):
+   - شغّل: python3 scripts/social_tool.py --url "<URL>" --compact (لتوفير التوكنات)
+   - وللفيديوهات شغّل: python3 scripts/video_vision.py --url "<URL>" --frames 6 --out ./social_analysis
+   - افتح صورة storyboard.jpg واحدة فقط + اقرأ transcript.text ثم لخّص المحتوى والإحصائيات والحساب باختصار.
+2. في شات سحابي بدون طرفية:
+   - استخدم البحث في الويب/جوجل للبحث عن الرابط وصاحب المحتوى والمعلومات العامة، مع التوضيح إذا كان هناك جزء يحتاج تشغيلاً محلياً.
+
+=== Copy-Paste Prompt (English) ===
+
+Whenever I send a link from any social platform:
+1. Locally: run `python3 scripts/social_tool.py --url "<URL>" --compact` and (for videos) `python3 scripts/video_vision.py --url "<URL>" --frames 6 --out ./social_analysis`. Inspect the single `storyboard.jpg` first to save tokens, then return a concise summary.
+2. In cloud chat without shell access: use built-in web search and distinguish verified web info from local-only inspection.
